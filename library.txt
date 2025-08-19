@@ -1,0 +1,10 @@
+LibroPrestado {idLibro = "001", nombreLibro = "El Principito", autor = "Antoine de Saint-Exupery", prestamo = 2025-08-18 12:00:00 UTC, devolucion = Nothing}
+LibroPrestado {idLibro = "002", nombreLibro = "Cien Anos de Soledad", autor = "Gabriel Garcia Marquez", prestamo = 2025-08-15 09:30:00 UTC, devolucion = Just 2025-08-17 16:00:00 UTC}
+LibroPrestado {idLibro = "003", nombreLibro = "1984", autor = "George Orwell", prestamo = 2025-08-16 14:45:00 UTC, devolucion = Nothing}
+LibroPrestado {idLibro = "004", nombreLibro = "Don Quijote de la Mancha", autor = "Miguel de Cervantes", prestamo = 2025-08-12 10:15:00 UTC, devolucion = Just 2025-08-14 12:20:00 UTC}
+LibroPrestado {idLibro = "005", nombreLibro = "La Odisea", autor = "Homero", prestamo = 2025-08-17 11:00:00 UTC, devolucion = Nothing}
+LibroPrestado {idLibro = "006", nombreLibro = "Moby Dick", autor = "Herman Melville", prestamo = 2025-08-10 08:00:00 UTC, devolucion = Just 2025-08-13 18:30:00 UTC}
+LibroPrestado {idLibro = "007", nombreLibro = "Hamlet", autor = "William Shakespeare", prestamo = 2025-08-16 16:20:00 UTC, devolucion = Nothing}
+LibroPrestado {idLibro = "008", nombreLibro = "El Hobbit", autor = "J.R.R. Tolkien", prestamo = 2025-08-14 09:00:00 UTC, devolucion = Just 2025-08-16 14:00:00 UTC}
+LibroPrestado {idLibro = "009", nombreLibro = "Frankenstein", autor = "Mary Shelley", prestamo = 2025-08-17 15:10:00 UTC, devolucion = Nothing}
+LibroPrestado {idLibro = "010", nombreLibro = "Dracula", autor = "Bram Stoker", prestamo = 2025-08-13 12:00:00 UTC, devolucion = Just 2025-08-15 10:45:00 UTC}
